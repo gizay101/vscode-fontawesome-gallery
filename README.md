@@ -1,9 +1,16 @@
 # Font Awesome Gallery
 
+> **Note:** This is an unofficial Open VSX build of
+> [Font Awesome Gallery](https://github.com/TOMIVERGARA/vscode-fontawesome-gallery)
+> by **Tomas Vergara**. All credit goes to the original author. The only changes are
+> to the publishing metadata (package.json) and this README, made November 2026, so the
+> extension can be installed from Open VSX (VSCodium, Cursor, Theia, etc.).
+> Licensed under GPL-3.0, same as the original. If you use the Microsoft VS Code
+> Marketplace, install the
+> [official version](https://marketplace.visualstudio.com/items?itemName=tomasvergara.vscode-fontawesome-gallery) instead.
+
 > Browse, search, and copy Font Awesome icons without ever leaving VS Code.
 
-[![Version](https://img.shields.io/badge/version-1.0.0-blue)](https://marketplace.visualstudio.com/items?itemName=tomasvergara.vscode-fontawesome-gallery)
-[![Installs](https://img.shields.io/badge/installs-93k%2B-brightgreen)](https://marketplace.visualstudio.com/items?itemName=tomasvergara.vscode-fontawesome-gallery)
 [![FA v5](https://img.shields.io/badge/Font%20Awesome-v5%20Free-orange)](https://fontawesome.com)
 [![FA v6](https://img.shields.io/badge/Font%20Awesome-v6%20Free-blue)](https://fontawesome.com)
 [![FA v7](https://img.shields.io/badge/Font%20Awesome-v7%20Free-blueviolet)](https://fontawesome.com)
@@ -65,9 +72,9 @@ Click any icon to trigger your configured action. Right-click (or long-press) to
 
 ## Installation
 
-Search for **Font Awesome Gallery** in the VS Code Extensions panel, or install it directly from the Marketplace:
+**Open VSX (VSCodium, Cursor, Theia, etc.):** search for **Font Awesome Gallery (Open VSX)** in the Extensions panel, or get it from [open-vsx.org/extension/gizay101/vscode-fontawesome-gallery](https://open-vsx.org/extension/gizay101/vscode-fontawesome-gallery).
 
-[![Install from Marketplace](https://img.shields.io/badge/VS%20Code%20Marketplace-Install-blue)](https://marketplace.visualstudio.com/items?itemName=tomasvergara.vscode-fontawesome-gallery)
+**Microsoft VS Code:** install the [official version](https://marketplace.visualstudio.com/items?itemName=tomasvergara.vscode-fontawesome-gallery) from the Marketplace, published by the original author.
 
 ---
 
@@ -116,4 +123,4 @@ See [CHANGELOG.md](CHANGELOG.md) for the full version history.
 
 ## License
 
-See [LICENSE](LICENCE) for license details.
+GPL-3.0. See [LICENSE](LICENSE) for license details. Original work © Tomas Vergara.
