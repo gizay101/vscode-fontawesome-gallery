@@ -72,7 +72,7 @@ Click any icon to trigger your configured action. Right-click (or long-press) to
 
 ## Installation
 
-**Open VSX (VSCodium, Cursor, Theia, etc.):** search for **Font Awesome Gallery (Open VSX)** in the Extensions panel, or get it from [open-vsx.org/extension/gizay101/vscode-fontawesome-gallery](https://open-vsx.org/extension/gizay101/vscode-fontawesome-gallery).
+**Open VSX (VSCodium, Cursor, Theia, etc.):** search for **Font Awesome Gallery (Open VSX)** in the Extensions panel, or get it from [open-vsx.org/extension/giz/vscode-fontawesome-gallery](https://open-vsx.org/extension/giz/vscode-fontawesome-gallery).
 
 **Microsoft VS Code:** install the [official version](https://marketplace.visualstudio.com/items?itemName=tomasvergara.vscode-fontawesome-gallery) from the Marketplace, published by the original author.
 
